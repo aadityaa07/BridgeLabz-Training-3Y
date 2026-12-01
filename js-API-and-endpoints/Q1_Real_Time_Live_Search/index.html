@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q1 - Real-Time Live Search</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header><h1>Product Live Search</h1></header>
+    <main>
+        <section aria-labelledby="search-heading">
+            <h2 id="search-heading">Find a product</h2>
+            <label for="search">Search products</label>
+            <input type="search" id="search" placeholder="Start typing a product name..." autocomplete="off">
+            <p id="loading" role="status" aria-live="polite" hidden>Loading...</p>
+            <p id="message" aria-live="polite"></p>
+            <div id="results" class="product-grid" aria-live="polite"></div>
+        </section>
+    </main>
+    <footer><p>Live search powered by jQuery AJAX and JSON Server.</p></footer>
+</body>
+</html>

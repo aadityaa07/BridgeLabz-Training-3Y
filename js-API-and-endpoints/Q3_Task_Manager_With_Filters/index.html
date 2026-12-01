@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q3 - Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header><h1>Task Manager</h1></header>
+    <main>
+        <section aria-labelledby="filter-heading">
+            <h2 id="filter-heading">Filter Tasks</h2>
+            <label for="filter">Choose a filter</label>
+            <select id="filter">
+                <option value="all">All Tasks</option>
+                <option value="Low">Low Priority</option>
+                <option value="Medium">Medium Priority</option>
+                <option value="High">High Priority</option>
+                <option value="completed">Completed</option>
+            </select>
+            <p id="message" role="status" aria-live="polite"></p>
+            <ul id="task-list"></ul>
+        </section>
+    </main>
+    <footer><p>Tasks are loaded and updated using jQuery AJAX.</p></footer>
+</body>
+</html>

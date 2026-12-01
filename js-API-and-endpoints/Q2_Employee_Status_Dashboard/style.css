@@ -1,0 +1,19 @@
+/* Shared simple styling for the AJAX exercises */
+* { box-sizing: border-box; }
+body { margin: 0; padding: 20px; font-family: Arial, sans-serif; line-height: 1.5; color: #20242a; background: #f5f7fa; }
+header, main, footer { max-width: 850px; margin: 0 auto 18px; }
+header, footer { background: #e7edf5; padding: 12px 18px; border-radius: 8px; }
+input, select, button { font: inherit; padding: 8px 10px; margin: 6px 0; }
+input[type="search"] { display: block; width: min(100%, 480px); }
+.product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin-top: 16px; }
+.product-card, .employee-row, .task-item { background: #fff; border: 1px solid #cbd3dd; border-radius: 8px; padding: 14px; margin: 10px 0; }
+.product-card img { display: block; width: 100%; max-width: 160px; height: 110px; object-fit: contain; }
+.employee-row { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; }
+.employee-row h3 { flex: 1; min-width: 180px; }
+.status { font-weight: bold; padding: 5px 9px; border-radius: 5px; }
+.status.active { color: #176b36; background: #dff4e5; }
+.status.inactive { color: #8a3c22; background: #fde8df; }
+#task-list { padding-left: 0; list-style: none; }
+.task-item { display: flex; align-items: center; gap: 12px; }
+.task-item span { flex: 1; }
+.completed-task { text-decoration: line-through; color: #697582; }
