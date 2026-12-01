@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Page Greeting</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="Q1_Welcome_Page.js" defer></script>
+</head>
+<body>
+    <header><h1>Welcome to Our Website</h1></header>
+    <main>
+        <section aria-labelledby="greeting-heading">
+            <h2 id="greeting-heading">Your Welcome Message</h2>
+            <p id="greeting" role="button" tabindex="0">Welcome!</p>
+            <p id="welcome-message">We are glad you are here. Explore, learn, and grow with us.</p>
+            <button id="change-greeting" type="button">Change Greeting</button>
+            <button id="toggle-message" type="button">Hide Welcome Message</button>
+            <p id="status" aria-live="polite"></p>
+        </section>
+        <section aria-labelledby="quotes-heading">
+            <h2 id="quotes-heading">A Little Motivation</h2>
+            <ul>
+                <li>Believe in your ability to improve.</li>
+                <li>Small steps lead to big achievements.</li>
+                <li>Consistency is more powerful than intensity.</li>
+                <li>Every day is a new opportunity to learn.</li>
+                <li>Keep going, even when progress feels slow.</li>
+            </ul>
+        </section>
+    </main>
+    <footer><p>&copy; 2026 Welcome Website</p></footer>
+</body>
+</html>

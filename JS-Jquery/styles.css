@@ -1,0 +1,26 @@
+/* Shared styles for the five jQuery exercises */
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; line-height: 1.5; margin: 0; padding: 20px; color: #222; background: #f7f8fa; }
+header, main, footer { max-width: 900px; margin: 0 auto 18px; }
+header, footer { padding: 12px 18px; background: #e9eef5; border-radius: 8px; }
+section { margin: 18px 0; }
+button { margin: 6px 6px 6px 0; padding: 9px 13px; cursor: pointer; }
+.product-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+.product, .faq-item, .banner, .member { background: white; border: 1px solid #ccd3dc; border-radius: 8px; padding: 14px; margin: 8px 0; }
+.product { cursor: pointer; }
+.product .details { display: none; }
+.discounted { border: 2px solid #d49b20; }
+.active-product { background: #e3f3ff; outline: 2px solid #2877b8; }
+.favorite.selected { background: #ffe0e6; color: #a40028; }
+.question { cursor: pointer; padding: 8px; }
+.question-hover { color: #1769aa; }
+.question-focused { background: #fff0c2; }
+.answer { padding: 8px 16px; }
+.banner { background: #fff3d8; min-height: 95px; }
+.controls, .directory-controls { margin-top: 16px; }
+.team, .reports { padding-left: 18px; }
+.member { margin: 10px 0; }
+.contact { color: #42566b; font-size: 0.95rem; }
+.direct-report-highlight { background: #dff5e5; border-color: #36945a; }
+.department-highlight { background: #e5edff; }
+.sibling-highlight { outline: 3px solid #db8b28; }

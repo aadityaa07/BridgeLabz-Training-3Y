@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Highlight</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="Q2_Product_Highlight.js" defer></script>
+</head>
+<body>
+    <header><h1>Featured Products</h1></header>
+    <main>
+        <section class="product-list" aria-label="Product catalogue">
+            <article class="product" data-stock="in" data-discount="20">
+                <h2>Wireless Headphones</h2><p>Price: ₹2,400</p>
+                <p class="details">Bluetooth, noise reduction, 20-hour battery.</p>
+                <button class="favorite" type="button" aria-label="Favorite Wireless Headphones">♡ Favorite</button>
+            </article>
+            <article class="product" data-stock="out" data-discount="0">
+                <h2>Smart Watch</h2><p>Price: ₹3,500</p>
+                <p class="details">Fitness tracking, notifications, water resistant.</p>
+                <button class="favorite" type="button" aria-label="Favorite Smart Watch">♡ Favorite</button>
+            </article>
+            <article class="product" data-stock="in" data-discount="15">
+                <h2>Bluetooth Speaker</h2><p>Price: ₹1,700</p>
+                <p class="details">Portable speaker with clear stereo sound.</p>
+                <button class="favorite" type="button" aria-label="Favorite Bluetooth Speaker">♡ Favorite</button>
+            </article>
+            <article class="product" data-stock="in" data-discount="0">
+                <h2>USB-C Hub</h2><p>Price: ₹900</p>
+                <p class="details">Multiport adapter for laptop connectivity.</p>
+                <button class="favorite" type="button" aria-label="Favorite USB-C Hub">♡ Favorite</button>
+            </article>
+            <article class="product" data-stock="out" data-discount="10">
+                <h2>Gaming Mouse</h2><p>Price: ₹1,200</p>
+                <p class="details">Ergonomic design with adjustable sensitivity.</p>
+                <button class="favorite" type="button" aria-label="Favorite Gaming Mouse">♡ Favorite</button>
+            </article>
+        </section>
+        <p id="product-status" aria-live="polite">Select a product to highlight it.</p>
+    </main>
+    <footer><p>Product demo catalogue</p></footer>
+</body>
+</html>

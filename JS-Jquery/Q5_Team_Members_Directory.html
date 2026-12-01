@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Members Directory</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="Q5_Team_Members_Directory.js" defer></script>
+</head>
+<body>
+    <header><h1>Team Members Directory</h1></header>
+    <main>
+        <section class="department" aria-labelledby="engineering-heading">
+            <h2 class="department-title" id="engineering-heading">Engineering Department</h2>
+            <div class="team">
+                <article class="member manager" data-name="Aarav">
+                    <h3>Aarav – Engineering Manager</h3><button class="manager-button" type="button">Show Direct Reports</button>
+                    <p class="contact">Email: aarav@example.com</p>
+                    <div class="reports">
+                        <article class="member employee"><h4>Diya – Developer</h4><p class="contact">Email: diya@example.com</p></article>
+                        <article class="member employee"><h4>Kabir – Tester</h4><p class="contact">Email: kabir@example.com</p></article>
+                    </div>
+                </article>
+                <article class="member employee standalone"><h3>Meera – UX Designer</h3><p class="contact">Email: meera@example.com</p></article>
+            </div>
+        </section>
+
+        <section class="department" aria-labelledby="marketing-heading">
+            <h2 class="department-title" id="marketing-heading">Marketing Department</h2>
+            <div class="team">
+                <article class="member manager" data-name="Ishaan">
+                    <h3>Ishaan – Marketing Manager</h3><button class="manager-button" type="button">Show Direct Reports</button>
+                    <p class="contact">Email: ishaan@example.com</p>
+                    <div class="reports">
+                        <article class="member employee"><h4>Sana – Content Executive</h4><p class="contact">Email: sana@example.com</p></article>
+                        <article class="member employee"><h4>Rohan – Social Media Executive</h4><p class="contact">Email: rohan@example.com</p></article>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="directory-controls" aria-label="Directory controls">
+            <button id="random-employee" type="button">Select Random Employee</button>
+            <button id="collapse-team" type="button">Collapse Teams</button>
+            <button id="expand-team" type="button">Expand Teams</button>
+        </section>
+        <p id="directory-status" aria-live="polite">Hover over a team member to see contact information.</p>
+    </main>
+    <footer><p>Company Directory</p></footer>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special Offer Banners</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="Q4_Special_Offer_Banner.js" defer></script>
+</head>
+<body>
+    <header><h1>Special Offers</h1></header>
+    <main>
+        <section aria-label="Promotional banners">
+            <article class="banner" id="banner1"><h2>Offer 1: 20% Off</h2><p>Save on selected accessories this week.</p></article>
+            <article class="banner" id="banner2"><h2>Offer 2: Free Delivery</h2><p>Free delivery on orders above ₹999.</p></article>
+            <article class="banner" id="banner3"><h2>Offer 3: Student Deal</h2><p>Special prices on study essentials.</p></article>
+            <article class="banner" id="banner4"><h2>Offer 4: Bundle Savings</h2><p>Buy a bundle and save more.</p></article>
+            <article class="banner" id="banner5"><h2>Offer 5: Weekend Sale</h2><p>Discover new deals every weekend.</p></article>
+        </section>
+        <section class="controls" aria-label="Banner controls">
+            <button id="hide" type="button">Hide First Banner</button>
+            <button id="show" type="button">Show All Banners</button>
+            <button id="slide-up" type="button">Slide Up</button>
+            <button id="slide-down" type="button">Slide Down</button>
+            <button id="fade-out" type="button">Fade Out</button>
+            <button id="fade-in" type="button">Fade In</button>
+        </section>
+        <p id="banner-status" aria-live="polite">Banners rotate automatically every 5 seconds.</p>
+    </main>
+    <footer><p>Offers are for demonstration purposes.</p></footer>
+</body>
+</html>
